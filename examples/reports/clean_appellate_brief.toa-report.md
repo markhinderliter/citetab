@@ -1,6 +1,6 @@
 # citetab report — clean_appellate_brief.docx
 
-- engine 0.5.0 · rule pack toa 1.1.0 · profile frap 1.0.0
+- engine 0.5.1 · rule pack toa 1.1.0 · profile frap 1.0.0
 - input: clean_appellate_brief.docx (sha256 96346125243f…)
 - render: LibreOffice 24.2.7.2 headless · fonts substituted (Consolas → DejaVu Sans Mono)
 - placement: heading "TABLE OF AUTHORITIES"
@@ -14,14 +14,19 @@
 ### Cases
 
 Brunner v. Caldwell, 344 P.3d 901 (Wash. 2015)	6
+
 Carmody v. Westfall Transit Auth., 512 F.3d 1042 (9th Cir. 2018)	3, 4, 5, 6
+
 Delgado v. Pinewood Credit Services, Inc., 487 U.S. 213 (1988)	3, 5
+
 Hartwell Industries v. National Labor Relations Board, 723 F.2d 388 (2d Cir. 1984)	5
 
 ### Statutes
 
 15 U.S.C. § 1692e	2, 4
+
 28 U.S.C. § 1291	2
+
 28 U.S.C. § 1331	1
 
 ### Regulations

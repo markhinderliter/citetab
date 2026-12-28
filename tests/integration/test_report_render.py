@@ -54,6 +54,17 @@ def _render(path: Path, profile: CourtProfile, *, generated_at: str) -> str:
 
 
 @_NEEDS_RENDER
+def test_cases_remain_separate_paragraphs_in_markdown(frap: CourtProfile) -> None:
+    report = _render(
+        BRIEFS / "clean_appellate_brief.docx", frap, generated_at="2026-06-09T12:00:00Z"
+    )
+    cases = report.split("### Cases\n\n", 1)[1].split("\n\n### ", 1)[0]
+    paragraphs = cases.split("\n\n")
+    assert len(paragraphs) == 4
+    assert all(entry.count("\t") == 1 and "\n" not in entry for entry in paragraphs)
+
+
+@_NEEDS_RENDER
 def test_report_byte_stable_after_masking(frap: CourtProfile) -> None:
     """Two reports differing only in the masked fields are equal after masking."""
     path = BRIEFS / "dirty_motion_brief.docx"

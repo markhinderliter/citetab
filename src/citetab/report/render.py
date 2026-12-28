@@ -100,8 +100,7 @@ def _toa_section(gen: GenerationResult, profile: CourtProfile) -> list[str]:
         lines.append("")
         for authority in group.authorities:
             pages = toa_builder.page_text(authority, profile)
-            lines.append(f"{authority.display_full}\t{pages}")
-        lines.append("")
+            lines.extend((f"{authority.display_full}\t{pages}", ""))
     return lines
 
 

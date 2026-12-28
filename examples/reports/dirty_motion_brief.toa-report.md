@@ -1,6 +1,6 @@
 # citetab report — dirty_motion_brief.docx
 
-- engine 0.5.0 · rule pack toa 1.1.0 · profile frap 1.0.0
+- engine 0.5.1 · rule pack toa 1.1.0 · profile frap 1.0.0
 - input: dirty_motion_brief.docx (sha256 ed2fea03c9db…)
 - render: LibreOffice 24.2.7.2 headless · fonts substituted (Consolas → DejaVu Sans Mono)
 - placement: heading "TABLE OF AUTHORITIES"
@@ -14,7 +14,9 @@
 ### Cases
 
 Carmody v. Westfall Transit Auth., 512 F.3d 1042 (9th Cir. 2018)	passim
+
 Delgado v. Pinewood Credit Services, Inc., 487 U.S. 213 (1988)	2, 3, 4, 5, 6
+
 United States v. Okafor, 891 F.3d 655 (9th Cir. 2019)	3, 4
 
 ### Statutes

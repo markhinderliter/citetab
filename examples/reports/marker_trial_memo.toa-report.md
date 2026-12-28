@@ -1,6 +1,6 @@
 # citetab report — marker_trial_memo.docx
 
-- engine 0.5.0 · rule pack toa 1.1.0 · profile frap 1.0.0
+- engine 0.5.1 · rule pack toa 1.1.0 · profile frap 1.0.0
 - input: marker_trial_memo.docx (sha256 62f79748ca99…)
 - render: LibreOffice 24.2.7.2 headless · fonts substituted (Consolas → DejaVu Sans Mono)
 - placement: [[TOA]] marker, consumed
@@ -14,6 +14,7 @@
 ### Cases
 
 Carmody v. Westfall Transit Auth., 512 F.3d 1042 (9th Cir. 2018)	1, 2
+
 Delgado v. Pinewood Credit Services, Inc., 487 U.S. 213 (1988)	2
 
 ### Statutes

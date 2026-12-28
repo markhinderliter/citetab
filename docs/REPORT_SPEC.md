@@ -59,7 +59,9 @@ is reproducible against the exact definitions in force.
 A level-2 `## Table of Authorities` heading, then one level-3 subsection
 per profile group in the profile's group order (FRAP: Cases, Statutes,
 Regulations, Rules — empty groups are omitted). Within a group, entries are
-in the profile's sort order. Each entry is one line:
+in the profile's sort order. Each entry is one line, separated from the next
+by a blank line so Markdown viewers display each authority and its pages
+as a separate paragraph:
 
 ```
 {authority as the profile formats it}{tab}{page list | passim}

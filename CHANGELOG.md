@@ -50,6 +50,9 @@ heading variant); **patch** = documentation and clarity only.
 
 ### Fixed
 
+- Separate Table of Authorities entries in the Markdown findings report so
+  each citation stays with its page list in rendered previews.
+
 - No-placement path (TT-005) no longer raises `ConvergenceError` when a
   body occurrence cannot be measured in the TOA-less render. The
   missing-page guard in `freeze_registry` is now scoped to the
